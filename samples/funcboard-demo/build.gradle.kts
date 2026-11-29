@@ -13,9 +13,10 @@ android {
         applicationId = "boolgasoft.funcboard.demo"
         minSdk = 24
         targetSdk = 37
-        // the library's version (build.gradle.kts at the root): 0.1.0 is versionCode 100
+        // the library's version (build.gradle.kts at the root): 0.1.0 is versionCode 100; a
+        // trial tag built by JitPack (0.1.0-rc1) counts as its release
         versionName = project.version.toString()
-        versionCode = versionName!!.split(".").map { it.toInt() }
+        versionCode = versionName!!.substringBefore('-').split(".").map { it.toInt() }
             .let { (lMajor, lMinor, lPatch) -> lMajor * 10000 + lMinor * 100 + lPatch }
     }
     compileOptions {
