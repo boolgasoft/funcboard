@@ -28,5 +28,5 @@ jobs:
           distribution: temurin
           java-version: 21
       # The Gradle cache between runs, and a check that gradle-wrapper.jar is genuine.
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
       - run: ./gradlew buildAll
