@@ -1,0 +1,11 @@
+{
+  "_note": [
+    "Nepali: the vowels of English loanwords (ॅ ॉ ऍ ऑ), rare in Nepali but met, go in the",
+    "long press of the vowel they derive from."
+  ],
+  "keys": [
+    {"c": "े", "set": {"more": [{"c": "ॅ"}, {"c": "३"}, {"c": "रु."}]}},
+    {"c": "ो", "set": {"more": [{"c": "ॉ"}, {"c": "९"}], "shift": {"c": "ओ", "more": [{"c": "ऑ"}]}}},
+    {"c": "ए", "set": {"more": [{"c": "ऍ"}]}}
+  ]
+}

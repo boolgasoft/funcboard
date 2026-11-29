@@ -1,0 +1,11 @@
+# How JitPack builds the tags of this repository (see BUILD.md, "Publishing").
+
+# Gradle and the Android Gradle plugin need a JDK 21 (gradle/gradle-daemon-jvm.properties);
+# JitPack's default JDK is older. SDKMAN keeps only the latest Temurin 21, under a name that
+# changes with each update: the name is looked up at build time rather than written here.
+before_install:
+  - JDK21=$(curl -s "https://api.sdkman.io/2/candidates/java/linuxx64/versions/list?installed=" | grep -o '21\.[0-9.+]*-tem' | head -1) && sdk install java "$JDK21" && sdk use java "$JDK21"
+
+# Only the three published modules: neither the demo nor lint.
+install:
+  - ./gradlew :funcboard:publishToMavenLocal :funcboard-compose:publishToMavenLocal :funcboard-layouts:publishToMavenLocal

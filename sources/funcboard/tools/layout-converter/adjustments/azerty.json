@@ -1,0 +1,15 @@
+{
+  "_note": [
+    "Adjustments proper to azerty-fr, applied after the Funcboard rules.",
+    "",
+    "The AZERTY upstream has a 7th key on row 3, after n: the apostrophe (long press on the",
+    "typographic single quotes). It is removed: the apostrophe is already a hint and a long",
+    "press on c, and its removal leaves Shift and backspace room to be wider (1.5 instead of",
+    "the minimum)."
+  ],
+  "remove": [
+    {
+      "c": "'"
+    }
+  ]
+}

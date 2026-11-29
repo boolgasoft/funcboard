@@ -1,0 +1,13 @@
+{
+  "_note": [
+    "Nepali: the vowels of English loanwords (ॅ ॉ ऍ ऑ), rare in Nepali but met, go in the",
+    "long press of the vowel they derive from; the nukta (़) on the virama."
+  ],
+  "keys": [
+    {"c": "े", "set": {"more": [{"c": "ॅ"}, {"c": "ः"}, {"c": "ऽ"}]}},
+    {"c": "व", "set": {"shift": {"c": "ो", "more": [{"c": "ॉ"}]}}},
+    {"c": "उ", "set": {"shift": {"c": "ए", "more": [{"c": "ऍ"}, {"c": "ण"}]}}},
+    {"c": "इ", "set": {"shift": {"c": "ृ", "more": [{"c": "ओ"}, {"c": "ऑ"}]}}},
+    {"c": "्", "set": {"more": [{"c": "़"}]}}
+  ]
+}

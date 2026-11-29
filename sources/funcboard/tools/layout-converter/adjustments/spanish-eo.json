@@ -1,0 +1,9 @@
+{
+  "_note": [
+    "Esperanto: ĥ was only on the symbols panel, which has no capitals, so Ĥ could not",
+    "be typed. It goes first in the long press of h, like the other Esperanto letters."
+  ],
+  "keys": [
+    {"c": "h", "set": {"more": [{"c": "ĥ"}, {"c": "-"}, {"c": "w"}, {"c": "ŵ"}]}}
+  ]
+}

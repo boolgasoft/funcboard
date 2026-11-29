@@ -1,0 +1,16 @@
+{
+  "_note": [
+    "Dubeolsik: Shift gives the double consonants and the two Y vowels, as on every",
+    "Korean PC keyboard (Unexpected Keyboard only puts them in a corner). They are",
+    "also exactly what the server learns with Shift + key under a Korean IME."
+  ],
+  "keys": [
+    {"c": "ㅂ", "set": {"shift": {"c": "ㅃ"}}},
+    {"c": "ㅈ", "set": {"shift": {"c": "ㅉ"}}},
+    {"c": "ㄷ", "set": {"shift": {"c": "ㄸ"}}},
+    {"c": "ㄱ", "set": {"shift": {"c": "ㄲ"}}},
+    {"c": "ㅅ", "set": {"shift": {"c": "ㅆ"}}},
+    {"c": "ㅐ", "set": {"shift": {"c": "ㅒ"}}},
+    {"c": "ㅔ", "set": {"shift": {"c": "ㅖ"}}}
+  ]
+}

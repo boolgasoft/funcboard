@@ -1,0 +1,151 @@
+{
+ "_note": [
+  "Letters CLDR lists for a language that a layout deliberately does not offer,",
+  "with the reason. Read by check_exemplars.py, which reports an exception that",
+  "is no longer needed."
+ ],
+ "layout-azerty-nl_BE": {
+  "íj́": "ij with acute, for emphasis only"
+ },
+ "layout-qwerty-nl": {
+  "íj́": "ij with acute, for emphasis only"
+ },
+ "layout-bengali-bn_IN": {
+  "ঌ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ৡ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ৠ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ৄ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ৢ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ৣ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ঽ": "avagraha, rare",
+  "৺": "isshar, a religious abbreviation sign",
+  "ৗ": "length mark, typed as part of the two-part vowel sign it belongs to"
+ },
+ "layout-bengali_akkhor-bn_BD": {
+  "ৠ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ৄ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "৺": "isshar, a religious abbreviation sign"
+ },
+ "layout-east_slavic-uk": {
+  "ʼ": "the ASCII apostrophe, present, is what everyone types"
+ },
+ "layout-hindi_compact-hi": {
+  "ऌ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ऽ": "avagraha, rare",
+  "ळ": "Marathi and Vedic letter, not used in Hindi"
+ },
+ "layout-kannada-kn_IN": {
+  "ಌ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ೡ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ೠ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ೄ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ಽ": "avagraha, rare",
+  "ೕ": "length mark, typed as part of the two-part vowel sign it belongs to",
+  "ೖ": "length mark, typed as part of the two-part vowel sign it belongs to",
+  "಼": "nukta, for borrowed sounds, rare in Kannada",
+  "ಃ": "visarga, rare in Kannada words"
+ },
+ "layout-marathi-mr_IN": {
+  "ऌ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ऽ": "avagraha, rare",
+  "ॐ": "religious symbol, not a current letter"
+ },
+ "layout-nepali_romanized-ne_NP": {
+  "ऌ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ळ": "Marathi and Vedic letter, not used in current Nepali"
+ },
+ "layout-nepali_traditional-ne_NP": {
+  "ऌ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ळ": "Marathi and Vedic letter, not used in current Nepali"
+ },
+ "layout-phonetic-gu": {
+  "ં": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ઃ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "આ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ઈ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ઊ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ઐ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ઔ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ખ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ઘ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "છ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ઝ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ઠ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ઢ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ણ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "થ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ધ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ફ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ભ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "શ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ળ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ી": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ૂ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ૈ": "missing from the upstream phonetic layout; the primary layout, InScript, has it",
+  "ૌ": "missing from the upstream phonetic layout; the primary layout, InScript, has it"
+ },
+ "layout-slavonic-cu": {
+  "҂": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷠ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷡ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷢ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷣ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "є": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷤ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷥ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ѕ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ꙁ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "і": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ї": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷦ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷧ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷨ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷩ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ѻ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷪ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷬ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷭ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ꙋ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷯ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ѿ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ꙍ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ѽ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷱ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⸯ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ꙿ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ы": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ѣ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ѫ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ѧ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ѱ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ѷ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "ⷴ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Є": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ѕ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ꙁ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "І": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ї": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ѻ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ꙋ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ѿ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ꙍ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ѽ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ы": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ѣ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ѫ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ѧ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ѱ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing",
+  "Ѷ": "Church Slavonic superscript or archaic letter: the upstream layout covers current liturgical typing"
+ },
+ "layout-telugu-te_IN": {
+  "ఌ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ౡ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ౠ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ౄ": "vocalic L or long vocalic R/L: archaic or Sanskrit only, not typed in current usage",
+  "ౕ": "length mark, typed as part of the two-part vowel sign it belongs to",
+  "ౖ": "length mark, typed as part of the two-part vowel sign it belongs to"
+ },
+ "layout-thai-th": {
+  "๎": "yamakkan, archaic"
+ }
+}

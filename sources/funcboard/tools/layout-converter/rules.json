@@ -1,0 +1,272 @@
+{
+  "_note": [
+    "Funcboard design rules, common to EVERY layout. convert.py applies them after resolving",
+    "the SimpleKeyboard upstream."
+  ],
+  "digitSymbols": {
+    "_note": [
+      "The symbols of the digits, on two channels. HINT: the symbol the upstream puts on the",
+      "digit row with Shift (! @ # <currency> % ^ & * ( )). LONG PRESS: that symbol, then the",
+      "list below (by position, not by character: it also holds for non-Latin digits), then",
+      "the upstream's fractions, without duplicates.",
+      "The list: the AltGr symbols of the digit row of a physical AZERTY, without the accented",
+      "letters proper to French. Universal, decided once."
+    ],
+    "byPosition": [
+      [],
+      [
+        "~"
+      ],
+      [
+        "#"
+      ],
+      [
+        "{"
+      ],
+      [
+        "["
+      ],
+      [
+        "|"
+      ],
+      [
+        "`"
+      ],
+      [
+        "\\"
+      ],
+      [
+        "^"
+      ],
+      [
+        "@"
+      ]
+    ]
+  },
+  "punctuationKey": {
+    "_note": [
+      "A '.' key inserted just before backspace, in the row that carries Shift. Its content",
+      "takes the upstream's bottom row, which Funcboard does not keep: character = keyspec_period,",
+      "long press = morekeys_period then keyspec_comma, without duplicates. Local punctuation",
+      "lives there.",
+      "",
+      "Hint: preferredHint, unless it is already a hint on another key. The upstream's hints",
+      "never move: the '.' key falls back on the first character of its long press that is",
+      "not a hint anywhere. On QWERTY, '?' is already on m: the hint becomes ','."
+    ],
+    "preferredHint": "?"
+  },
+  "currencyOnE": {
+    "_note": [
+      "The local currency (currencyKeyStyle key of key_styles_currency.xml, chosen by country",
+      "and language) becomes the hint on 'e', in place of the upstream's hint, and enters its",
+      "long press just before the former hint.",
+      "A layout WITHOUT a letter 'e' (non-Latin scripts) has no place set aside for the",
+      "currency: the rule does not apply, and convert.py reports it."
+    ]
+  },
+  "bottomRow": {
+    "id": "bottom",
+    "_note": [
+      "The widths are not in this file: the engine decides them (KeyWidths). Here: Enter is 2,",
+      "the space bar fills the free room with a minimum of 3, the rest is 1 -- that is 10, like",
+      "the letter rows. When the grid widens (Shift and backspace at their minimum), the space",
+      "bar absorbs it.",
+      "",
+      "The two arrows are side by side, not on either side of the space bar: next to the space",
+      "bar, the right arrow was mistaken for the Tab glyph.",
+      "",
+      "The switch key is in the bottom LEFT corner, at the same place as on the panel: a switch",
+      "must stay at the same place in both modes, or one looks for it. The bottom right corner",
+      "belongs to Enter, in both modes.",
+      "",
+      "Tab is next to Enter, not on the left: at a prompt, the real rhythm is 'a few letters,",
+      "Tab, a few letters, Tab, Enter'. Both keys alternate with typing, so both must be under",
+      "the thumb. On a phone, completion is no luxury: it is what makes typing a path viable.",
+      "",
+      "Esc went to the panel: at a bash prompt in emacs mode it is hardly ever used, whereas Tab",
+      "is used all the time. Esc is intensive only in vi, a sub-case. Fallback for those: Ctrl+[",
+      "sends exactly Esc (same byte, 0x1B), and [ is on the long press of t.",
+      "",
+      "On a Mac (platformMac token), Command replaces Ctrl: it is the key pressed a hundred times",
+      "a day there (copy, paste, save), Ctrl is hardly used but in a terminal -- it stays on the",
+      "panel and the symbols. The only row that depends on the platform."
+    ],
+    "variants": [
+      {
+        "when": [
+          "platformMac"
+        ],
+        "keys": [
+          {
+            "key": "panel",
+            "label": "Fn",
+            "nav": "Ψ",
+            "_note": "Fn, as the sign of the same panel on the symbols panel. Long press: the symbols panel directly, shown by the sign in the top left corner (the top right is for what a long press gives on the spot)."
+          },
+          {
+            "key": "meta",
+            "label": "⌘"
+          },
+          {
+            "key": "left",
+            "label": "←",
+            "repeat": true
+          },
+          {
+            "key": "right",
+            "label": "→",
+            "repeat": true
+          },
+          {
+            "key": "space",
+            "label": "␣"
+          },
+          {
+            "key": "tab",
+            "label": "⇥",
+            "hint": "Esc",
+            "_note": "Esc on a long press: on every physical keyboard, Esc is right above Tab. The link is geometric, not arbitrary -- that is what makes it learnable without effort. The hint makes it discoverable.",
+            "more": [
+              {
+                "key": "esc",
+                "label": "Esc"
+              }
+            ]
+          },
+          {
+            "key": "enter",
+            "label": "⏎"
+          }
+        ]
+      },
+      {
+        "default": true,
+        "keys": [
+          {
+            "key": "panel",
+            "label": "Fn",
+            "nav": "Ψ",
+            "_note": "Fn, as the sign of the same panel on the symbols panel. Long press: the symbols panel directly, shown by the sign in the top left corner (the top right is for what a long press gives on the spot)."
+          },
+          {
+            "key": "ctrl",
+            "label": "Ctrl"
+          },
+          {
+            "key": "left",
+            "label": "←",
+            "repeat": true
+          },
+          {
+            "key": "right",
+            "label": "→",
+            "repeat": true
+          },
+          {
+            "key": "space",
+            "label": "␣"
+          },
+          {
+            "key": "tab",
+            "label": "⇥",
+            "hint": "Esc",
+            "_note": "Esc on a long press: on every physical keyboard, Esc is right above Tab. The link is geometric, not arbitrary -- that is what makes it learnable without effort. The hint makes it discoverable.",
+            "more": [
+              {
+                "key": "esc",
+                "label": "Esc"
+              }
+            ]
+          },
+          {
+            "key": "enter",
+            "label": "⏎"
+          }
+        ]
+      }
+    ]
+  },
+  "symbolsBottomRow": {
+    "id": "bottom",
+    "_note": [
+      "Bottom row of the symbols panel. One label per destination: the keyboard sign goes back",
+      "to the letters (1st key, as on the special panel), the three dots go to the special panel",
+      "(as from the letters). Enter at the bottom right. The space bar is for typing 'a = b'",
+      "without going back to the letters.",
+      "",
+      "Meta (Windows key, Super, Command) is here on every platform: modifier + digit or",
+      "punctuation is common (zoom + - 0, tab 1..9, Win + . for emojis, Cmd + , for a Mac's",
+      "preferences), and the digits are on this page. Label: the Command sign on a Mac, the",
+      "Windows sign elsewhere -- under Linux, the Super key is almost always physically the key",
+      "with the Windows logo. A long press on a modifier sends it alone (Win: Start menu;",
+      "Super: activities)."
+    ],
+    "variants": [
+      {
+        "when": [
+          "platformMac"
+        ],
+        "keys": [
+          {
+            "key": "letters",
+            "label": "⌨︎",
+            "nav": "Fn",
+            "_note": "One navigation key per panel: tap back to the letters, long press to the special panel, shown by Fn in the top left corner (no icon told it apart from the keyboard sign)."
+          },
+          {
+            "key": "meta",
+            "label": "⌘"
+          },
+          {
+            "key": "ctrl",
+            "label": "Ctrl"
+          },
+          {
+            "key": "alt",
+            "label": "Alt"
+          },
+          {
+            "key": "space",
+            "label": "␣"
+          },
+          {
+            "key": "enter",
+            "label": "⏎"
+          }
+        ]
+      },
+      {
+        "default": true,
+        "keys": [
+          {
+            "key": "letters",
+            "label": "⌨︎",
+            "nav": "Fn",
+            "_note": "One navigation key per panel: tap back to the letters, long press to the special panel, shown by Fn in the top left corner (no icon told it apart from the keyboard sign)."
+          },
+          {
+            "key": "meta",
+            "label": "⊞"
+          },
+          {
+            "key": "ctrl",
+            "label": "Ctrl"
+          },
+          {
+            "key": "alt",
+            "label": "Alt"
+          },
+          {
+            "key": "space",
+            "label": "␣"
+          },
+          {
+            "key": "enter",
+            "label": "⏎"
+          }
+        ]
+      }
+    ]
+  }
+}

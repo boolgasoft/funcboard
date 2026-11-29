@@ -1,0 +1,17 @@
+{
+  "_note": [
+    "Welsh: Unexpected Keyboard types the accents with dead keys (a whole key after l,",
+    "and a corner of the apostrophe), which the converter drops. The accented vowels",
+    "become long-press variants instead, before the symbols: circumflex (to bach, by far",
+    "the most frequent), diaeresis, acute, grave."
+  ],
+  "keys": [
+    {"c": "a", "set": {"more": [{"c": "â"}, {"c": "ä"}, {"c": "á"}, {"c": "à"}, {"c": "`"}]}},
+    {"c": "e", "set": {"more": [{"c": "ê"}, {"c": "ë"}, {"c": "é"}, {"c": "è"}, {"c": "£"}, {"c": "!"}, {"c": "#"}]}},
+    {"c": "i", "set": {"more": [{"c": "î"}, {"c": "ï"}, {"c": "í"}, {"c": "ì"}, {"c": "*"}]}},
+    {"c": "o", "set": {"more": [{"c": "ô"}, {"c": "ö"}, {"c": "ó"}, {"c": "ò"}, {"c": "("}]}},
+    {"c": "u", "set": {"more": [{"c": "û"}, {"c": "ü"}, {"c": "ú"}, {"c": "ù"}, {"c": "&"}]}},
+    {"c": "w", "set": {"more": [{"c": "ŵ"}, {"c": "ẅ"}, {"c": "ẃ"}, {"c": "ẁ"}, {"c": "~"}, {"c": "@"}]}},
+    {"c": "y", "set": {"more": [{"c": "ŷ"}, {"c": "ÿ"}, {"c": "ý"}, {"c": "ỳ"}, {"c": "^"}]}}
+  ]
+}

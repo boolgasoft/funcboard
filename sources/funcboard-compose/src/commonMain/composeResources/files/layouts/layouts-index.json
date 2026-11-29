@@ -1,0 +1,620 @@
+[
+ {
+  "id": "layout-qwerty-af",
+  "locale": "af",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-az_AZ",
+  "locale": "az_AZ",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-en_IN",
+  "locale": "en_IN",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-en_GB",
+  "locale": "en_GB",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-en_US",
+  "locale": "en_US",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-id",
+  "locale": "id",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-is",
+  "locale": "is",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-it",
+  "locale": "it",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-lt",
+  "locale": "lt",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-lv",
+  "locale": "lv",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-ms_MY",
+  "locale": "ms_MY",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-nl",
+  "locale": "nl",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-pl",
+  "locale": "pl",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-ro",
+  "locale": "ro",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-sk",
+  "locale": "sk",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-sw",
+  "locale": "sw",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-vi",
+  "locale": "vi",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-zu",
+  "locale": "zu",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwertz-cs",
+  "locale": "cs",
+  "layoutName": "QWERTZ",
+  "primary": true
+ },
+ {
+  "id": "layout-qwertz-de",
+  "locale": "de",
+  "layoutName": "QWERTZ",
+  "primary": true
+ },
+ {
+  "id": "layout-qwertz-hr",
+  "locale": "hr",
+  "layoutName": "QWERTZ",
+  "primary": true
+ },
+ {
+  "id": "layout-qwertz-hu",
+  "locale": "hu",
+  "layoutName": "QWERTZ",
+  "primary": true
+ },
+ {
+  "id": "layout-qwertz-sl",
+  "locale": "sl",
+  "layoutName": "QWERTZ",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-fr_CA",
+  "locale": "fr_CA",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-ergol-fr_CA",
+  "locale": "fr_CA",
+  "layoutName": "Ergo-L",
+  "primary": false
+ },
+ {
+  "id": "layout-azerty-fr",
+  "locale": "fr",
+  "layoutName": "AZERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-bepo-fr",
+  "locale": "fr",
+  "layoutName": "BÉPO",
+  "primary": false
+ },
+ {
+  "id": "layout-ergol-fr",
+  "locale": "fr",
+  "layoutName": "Ergo-L",
+  "primary": false
+ },
+ {
+  "id": "layout-azerty-nl_BE",
+  "locale": "nl_BE",
+  "layoutName": "AZERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-spanish-ca",
+  "locale": "ca",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-spanish-es",
+  "locale": "es",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-spanish-es_US",
+  "locale": "es_US",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-spanish-es_419",
+  "locale": "es_419",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-spanish-eu_ES",
+  "locale": "eu_ES",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-spanish-gl_ES",
+  "locale": "gl_ES",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-spanish-tl",
+  "locale": "tl",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-spanish-eo",
+  "locale": "eo",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-nordic-da",
+  "locale": "da",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-nordic-et_EE",
+  "locale": "et_EE",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-nordic-fi",
+  "locale": "fi",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-nordic-nb",
+  "locale": "nb",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-nordic-sv",
+  "locale": "sv",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-swiss-fr_CH",
+  "locale": "fr_CH",
+  "layoutName": "QWERTZ",
+  "primary": true
+ },
+ {
+  "id": "layout-bepo-fr_CH",
+  "locale": "fr_CH",
+  "layoutName": "BÉPO",
+  "primary": false
+ },
+ {
+  "id": "layout-ergol-fr_CH",
+  "locale": "fr_CH",
+  "layoutName": "Ergo-L",
+  "primary": false
+ },
+ {
+  "id": "layout-swiss-de_CH",
+  "locale": "de_CH",
+  "layoutName": "QWERTZ",
+  "primary": true
+ },
+ {
+  "id": "layout-swiss-it_CH",
+  "locale": "it_CH",
+  "layoutName": "QWERTZ",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-tr",
+  "locale": "tr",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-turkish_q-tr",
+  "locale": "tr",
+  "layoutName": "Q",
+  "primary": false
+ },
+ {
+  "id": "layout-turkish_f-tr",
+  "locale": "tr",
+  "layoutName": "F",
+  "primary": false
+ },
+ {
+  "id": "layout-uzbek-uz_UZ",
+  "locale": "uz_UZ",
+  "layoutName": "UZBEK",
+  "primary": true
+ },
+ {
+  "id": "layout-arabic-ar",
+  "locale": "ar",
+  "layoutName": "ARABIC",
+  "primary": true
+ },
+ {
+  "id": "layout-east_slavic-be_BY",
+  "locale": "be_BY",
+  "layoutName": "ЙЦУКЕН",
+  "primary": true
+ },
+ {
+  "id": "layout-east_slavic-kk",
+  "locale": "kk",
+  "layoutName": "ЙЦУКЕН",
+  "primary": true
+ },
+ {
+  "id": "layout-east_slavic-ky",
+  "locale": "ky",
+  "layoutName": "ЙЦУКЕН",
+  "primary": true
+ },
+ {
+  "id": "layout-east_slavic-ru",
+  "locale": "ru",
+  "layoutName": "ЙЦУКЕН",
+  "primary": true
+ },
+ {
+  "id": "layout-east_slavic-uk",
+  "locale": "uk",
+  "layoutName": "ЙЦУКЕН",
+  "primary": true
+ },
+ {
+  "id": "layout-bulgarian-bg",
+  "locale": "bg",
+  "layoutName": "ЯВЕРТЪ",
+  "primary": true
+ },
+ {
+  "id": "layout-bulgarian_bds-bg",
+  "locale": "bg",
+  "layoutName": "БДС",
+  "primary": false
+ },
+ {
+  "id": "layout-bengali_unijoy-bn_BD",
+  "locale": "bn_BD",
+  "layoutName": "Unijoy",
+  "primary": true
+ },
+ {
+  "id": "layout-bengali_akkhor-bn_BD",
+  "locale": "bn_BD",
+  "layoutName": "Akkhor",
+  "primary": false
+ },
+ {
+  "id": "layout-bengali-bn_IN",
+  "locale": "bn_IN",
+  "layoutName": "Standard",
+  "primary": true
+ },
+ {
+  "id": "layout-greek-el",
+  "locale": "el",
+  "layoutName": "GREEK",
+  "primary": true
+ },
+ {
+  "id": "layout-farsi-fa",
+  "locale": "fa",
+  "layoutName": "FARSI",
+  "primary": true
+ },
+ {
+  "id": "layout-hindi-hi",
+  "locale": "hi",
+  "layoutName": "Standard",
+  "primary": true
+ },
+ {
+  "id": "layout-hindi_compact-hi",
+  "locale": "hi",
+  "layoutName": "Compact",
+  "primary": false
+ },
+ {
+  "id": "layout-armenian_phonetic-hy_AM",
+  "locale": "hy_AM",
+  "layoutName": "ARMENIAN_PHONETIC",
+  "primary": true
+ },
+ {
+  "id": "layout-hebrew-he",
+  "locale": "he",
+  "layoutName": "HEBREW",
+  "primary": true
+ },
+ {
+  "id": "layout-georgian-ka_GE",
+  "locale": "ka_GE",
+  "layoutName": "GEORGIAN",
+  "primary": true
+ },
+ {
+  "id": "layout-khmer-km_KH",
+  "locale": "km_KH",
+  "layoutName": "KHMER",
+  "primary": true
+ },
+ {
+  "id": "layout-kannada-kn_IN",
+  "locale": "kn_IN",
+  "layoutName": "KANNADA",
+  "primary": true
+ },
+ {
+  "id": "layout-lao-lo_LA",
+  "locale": "lo_LA",
+  "layoutName": "LAO",
+  "primary": true
+ },
+ {
+  "id": "layout-macedonian-mk",
+  "locale": "mk",
+  "layoutName": "MACEDONIAN",
+  "primary": true
+ },
+ {
+  "id": "layout-malayalam-ml_IN",
+  "locale": "ml_IN",
+  "layoutName": "MALAYALAM",
+  "primary": true
+ },
+ {
+  "id": "layout-mongolian-mn_MN",
+  "locale": "mn_MN",
+  "layoutName": "MONGOLIAN",
+  "primary": true
+ },
+ {
+  "id": "layout-marathi-mr_IN",
+  "locale": "mr_IN",
+  "layoutName": "MARATHI",
+  "primary": true
+ },
+ {
+  "id": "layout-nepali_romanized-ne_NP",
+  "locale": "ne_NP",
+  "layoutName": "Romanized",
+  "primary": true
+ },
+ {
+  "id": "layout-nepali_traditional-ne_NP",
+  "locale": "ne_NP",
+  "layoutName": "Traditional",
+  "primary": false
+ },
+ {
+  "id": "layout-sakha-sah",
+  "locale": "sah",
+  "layoutName": "SAKHA",
+  "primary": true
+ },
+ {
+  "id": "layout-serbian-sr",
+  "locale": "sr",
+  "layoutName": "SERBIAN",
+  "primary": true
+ },
+ {
+  "id": "layout-serbian_qwertz-sr_ZZ",
+  "locale": "sr_ZZ",
+  "layoutName": "QWERTZ",
+  "primary": true
+ },
+ {
+  "id": "layout-tamil-ta_IN",
+  "locale": "ta_IN",
+  "layoutName": "TAMIL",
+  "primary": true
+ },
+ {
+  "id": "layout-tamil-ta_SG",
+  "locale": "ta_SG",
+  "layoutName": "TAMIL",
+  "primary": true
+ },
+ {
+  "id": "layout-telugu-te_IN",
+  "locale": "te_IN",
+  "layoutName": "TELUGU",
+  "primary": true
+ },
+ {
+  "id": "layout-tajik-tg",
+  "locale": "tg",
+  "layoutName": "TAJIK",
+  "primary": true
+ },
+ {
+  "id": "layout-thai-th",
+  "locale": "th",
+  "layoutName": "THAI",
+  "primary": true
+ },
+ {
+  "id": "layout-urdu-ur",
+  "locale": "ur",
+  "layoutName": "URDU",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-pt_BR",
+  "locale": "pt_BR",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-hcesar-pt_BR",
+  "locale": "pt_BR",
+  "layoutName": "HCESAR",
+  "primary": false
+ },
+ {
+  "id": "layout-qwerty-pt_PT",
+  "locale": "pt_PT",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-hcesar-pt_PT",
+  "locale": "pt_PT",
+  "layoutName": "HCESAR",
+  "primary": false
+ },
+ {
+  "id": "layout-inscript-gu",
+  "locale": "gu",
+  "layoutName": "InScript",
+  "primary": true
+ },
+ {
+  "id": "layout-dubeolsik-ko",
+  "locale": "ko",
+  "layoutName": "두벌식",
+  "primary": true
+ },
+ {
+  "id": "layout-phonetic-gu",
+  "locale": "gu",
+  "layoutName": "Phonetic",
+  "primary": false
+ },
+ {
+  "id": "layout-imperial-en_Shaw",
+  "locale": "en_Shaw",
+  "layoutName": "Shaw Imperial",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-ckb",
+  "locale": "ckb",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-persian-ckb",
+  "locale": "ckb",
+  "layoutName": "Persian",
+  "primary": false
+ },
+ {
+  "id": "layout-hamvaj-tly",
+  "locale": "tly",
+  "layoutName": "Hamvaj",
+  "primary": true
+ },
+ {
+  "id": "layout-slavonic-cu",
+  "locale": "cu",
+  "layoutName": "Old Church Slavonic",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-cy",
+  "locale": "cy",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-haw",
+  "locale": "haw",
+  "layoutName": "QWERTY",
+  "primary": true
+ },
+ {
+  "id": "layout-qwertz-sq",
+  "locale": "sq",
+  "layoutName": "QWERTZ",
+  "primary": true
+ },
+ {
+  "id": "layout-qwerty-tly",
+  "locale": "tly",
+  "layoutName": "QWERTY",
+  "primary": false
+ }
+]

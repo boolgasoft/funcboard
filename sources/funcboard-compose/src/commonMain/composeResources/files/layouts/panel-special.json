@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "kind": "panel",
+  "id": "special",
+  "label": "Special keys",
+
+  "provenance": {
+    "source": "Funcboard design",
+    "license": "-",
+    "note": [
+      "This panel does NOT depend on the layout: it is the same for an AZERTY user and a",
+      "QWERTY user. So it does not come from the converter and is never regenerated.",
+      "Inspired by Termius (a button switches to a panel of special keys), but sized for an",
+      "application that drives a whole desktop and not a single terminal: hence F1-F12, which",
+      "Termius does not have."
+    ]
+  },
+
+  "style": {
+    "_note": [
+      "No rowHeightDp: the view gives every keyboard the same overall height (a share",
+      "of the screen), whatever its number of rows. The panel thus takes EXACTLY the",
+      "same room as the letters: the touchpad does not move when switching modes."
+    ]
+  },
+
+  "_note_reperes": [
+    "Two fixed points, the same on the keyboard and on the panel:",
+    "  - bottom LEFT corner: the switch. A switch that moves has to be looked for.",
+    "  - bottom RIGHT corner: Enter. Its natural place in both modes.",
+    "The switch stays at the same place, but its label says where it leads: ••• on the",
+    "letters (to this panel), ⌨ here (to the letters). One label per destination, like",
+    "?123 / ABC on Gboard."
+  ],
+
+  "_note_colonnes": [
+    "EVERY row is 6 units. The engine sizes on the widest row: mixing rows of 4 and 6 gave",
+    "narrow, centred rows of 4. At 6 columns, a key is about 60 dp wide, more than a letter",
+    "of the keyboard (36 dp): quite comfortable, nobody types in bursts here."
+  ],
+
+  "_note_ctrl_alt": [
+    "Ctrl and Alt stay although they are on the keyboard: F1-F12 exist ONLY on this panel,",
+    "and they must combine without leaving it. Ctrl+F5 (forced reload), Ctrl+F4 (close a",
+    "tab), and above all Ctrl+Alt+F1 to F6, which switch virtual console under Linux."
+  ],
+
+  "rows": [
+    {
+      "id": "modes",
+      "_note": [
+        "Esc at the top left: its position on every PC keyboard, so a sure landmark.",
+        "Then Tab, then the Ins/Del block and the paging keys."
+      ],
+      "keys": [
+        { "key": "esc",      "label": "Esc" },
+        { "key": "tab",      "label": "Tab" },
+        { "key": "insert",   "label": "Ins" },
+        { "key": "delete",   "label": "Del" },
+        { "key": "pageUp",   "label": "Pg ↑" },
+        { "key": "pageDown", "label": "Pg ↓" }
+      ]
+    },
+    {
+      "id": "cursor",
+      "_note": [
+        "Grouped by USE, not by the geometry of a physical keyboard: on a PC, Home and End are",
+        "in the same block as Page Up/Down. Here they are with the arrows, because they move the",
+        "CURSOR as the arrows do, where Page Up/Down scrolls the VIEW.",
+        "A welcome side effect: the arrows, the most used keys of the panel, come down one",
+        "row -- closer to the thumb."
+      ],
+      "keys": [
+        { "key": "left",  "label": "←", "repeat": true },
+        { "key": "up",    "label": "↑", "repeat": true },
+        { "key": "down",  "label": "↓", "repeat": true },
+        { "key": "right", "label": "→", "repeat": true },
+        { "key": "home",  "label": "Home" },
+        { "key": "end",   "label": "End" }
+      ]
+    },
+    {
+      "id": "fn-1",
+      "keys": [
+        { "key": "f1", "label": "F1" },
+        { "key": "f2", "label": "F2" },
+        { "key": "f3", "label": "F3" },
+        { "key": "f4", "label": "F4" },
+        { "key": "f5", "label": "F5" },
+        { "key": "f6", "label": "F6" }
+      ]
+    },
+    {
+      "id": "fn-2",
+      "keys": [
+        { "key": "f7",  "label": "F7" },
+        { "key": "f8",  "label": "F8" },
+        { "key": "f9",  "label": "F9" },
+        { "key": "f10", "label": "F10" },
+        { "key": "f11", "label": "F11" },
+        { "key": "f12", "label": "F12" }
+      ]
+    },
+    {
+      "id": "bottom",
+      "_note": [
+        "⌨ goes back to the letters (1st key, as on the symbols panel); its long press goes to",
+        "the symbols, shown by the sign at the top left. Shift is armed here because Home, End",
+        "and the arrows are here. No Fn: on a laptop, the Fn key exists and has another meaning.",
+        "Backspace is here to correct a command without going back to the letters."
+      ],
+      "keys": [
+        { "key": "letters",   "label": "⌨︎", "nav": "Ψ" },
+        { "key": "shift",     "label": "⇧" },
+        { "key": "ctrl",      "label": "Ctrl" },
+        { "key": "alt",       "label": "Alt" },
+        { "key": "backspace", "label": "⌫", "repeat": true },
+        { "key": "enter",     "label": "⏎" }
+      ]
+    }
+  ]
+}
