@@ -8,10 +8,10 @@ plugins {
 }
 
 // The coordinates applications use (JitPack builds them from the tags of
-// github.com/boolgasoft/funcboard). An application that includes this folder as a build of
-// its own (included build) gets these projects in their place.
+// github.com/boolgasoft/funcboard-android-keyboard-library). An application that includes this
+// folder as a build of its own (included build) gets these projects in their place.
 allprojects {
-    group = "com.github.boolgasoft.funcboard"
+    group = "com.github.boolgasoft.funcboard-android-keyboard-library"
     // JitPack builds a tag with JITPACK=true and VERSION=<the tag>: the published modules take
     // the tag as their version, so that a trial tag (0.1.0-rc1) gives consistent artifacts --
     // Kotlin Multiplatform's .module files name their variants by this version.
@@ -25,7 +25,7 @@ allprojects {
                 pom {
                     name.set("Funcboard")
                     description.set("The keyboard of a desktop computer on a touch screen, in the scripts of the world.")
-                    url.set("https://github.com/boolgasoft/funcboard")
+                    url.set("https://github.com/boolgasoft/funcboard-android-keyboard-library")
                     licenses {
                         license {
                             name.set("Apache License 2.0")
@@ -40,7 +40,7 @@ allprojects {
                         }
                     }
                     scm {
-                        url.set("https://github.com/boolgasoft/funcboard")
+                        url.set("https://github.com/boolgasoft/funcboard-android-keyboard-library")
                     }
                 }
             }

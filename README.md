@@ -1,6 +1,6 @@
 # Funcboard
 
-[![Build](https://github.com/boolgasoft/funcboard/actions/workflows/build.yml/badge.svg)](https://github.com/boolgasoft/funcboard/actions/workflows/build.yml)
+[![Build](https://github.com/boolgasoft/funcboard-android-keyboard-library/actions/workflows/build.yml/badge.svg)](https://github.com/boolgasoft/funcboard-android-keyboard-library/actions/workflows/build.yml)
 
 An on-screen keyboard for Android apps that **control a computer**: remote desktop, PC remote,
 SSH terminal. It is not a phone keyboard: it **sends keys, not just text** -- Ctrl, Alt, Win,
@@ -68,7 +68,7 @@ dependencyResolutionManagement {
 
 // build.gradle.kts of your Android app
 dependencies {
-    implementation("com.github.boolgasoft.funcboard:funcboard-compose:0.1.0")
+    implementation("com.github.boolgasoft.funcboard-android-keyboard-library:funcboard-compose:0.1.0")
 }
 ```
 

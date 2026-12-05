@@ -4,7 +4,8 @@
 // layouts/layouts-index.json.
 plugins {
     `java-library`
-    // published as com.github.boolgasoft.funcboard:funcboard-layouts (JitPack builds it from the tags)
+    // published as com.github.boolgasoft.funcboard-android-keyboard-library:funcboard-layouts
+    // (JitPack builds it from the tags)
     `maven-publish`
 }
 

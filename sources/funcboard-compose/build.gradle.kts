@@ -8,7 +8,8 @@ plugins {
     id("com.android.lint")
     id("org.jetbrains.compose")
     id("org.jetbrains.kotlin.plugin.compose")
-    // published as com.github.boolgasoft.funcboard:funcboard-compose (JitPack builds it from the tags)
+    // published as com.github.boolgasoft.funcboard-android-keyboard-library:funcboard-compose
+    // (JitPack builds it from the tags)
     `maven-publish`
 }
 

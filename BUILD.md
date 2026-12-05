@@ -63,9 +63,9 @@ CLDR data by `fetch_cldr.py` (license: `licenses/Unicode-3.0.txt`).
 
 ## Publishing
 
-The coordinates are `com.github.boolgasoft.funcboard:<module>:<version>` (`funcboard`,
-`funcboard-compose`, `funcboard-layouts`), set in `build.gradle.kts`. **JitPack** builds them
-from the tags of the repository; the tag is the version, without a "v" (`0.1.0`). On JitPack
+The coordinates are `com.github.boolgasoft.funcboard-android-keyboard-library:<module>:<version>`
+(`funcboard`, `funcboard-compose`, `funcboard-layouts`), set in `build.gradle.kts`: JitPack
+names the group after the repository. **JitPack** builds them from the tags of the repository; the tag is the version, without a "v" (`0.1.0`). On JitPack
 the published version is the tag itself (`build.gradle.kts` reads it from JitPack's `VERSION`),
 so that a trial tag such as `0.1.0-rc1` gives consistent artifacts; elsewhere it is the
 `version` written in `build.gradle.kts`, which a release tag must match. `jitpack.yml` gives

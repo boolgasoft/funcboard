@@ -3,7 +3,8 @@
 // iPhone is refused by the compiler from now on. No iOS target yet (it needs macOS).
 plugins {
     id("org.jetbrains.kotlin.multiplatform")
-    // published as com.github.boolgasoft.funcboard:funcboard (JitPack builds it from the tags)
+    // published as com.github.boolgasoft.funcboard-android-keyboard-library:funcboard
+    // (JitPack builds it from the tags)
     `maven-publish`
 }
 
